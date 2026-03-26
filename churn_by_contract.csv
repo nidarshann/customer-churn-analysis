@@ -1,0 +1,4 @@
+Contract,TotalCustomers,TotalChurned,ChurnRate,AvgMonthlyCharges,AvgTenure,AvgTotalCharges,RetainedCustomers
+Month-to-month,3876,1002,0.2585,59.12,27.5,1619.47,2874
+Two year,1697,252,0.1485,58.93,29.0,1702.36,1445
+One year,1470,207,0.1408,59.72,27.7,1636.91,1263

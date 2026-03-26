@@ -1,0 +1,11 @@
+RiskFactor,ChurnRate,AffectedCount,Category,OverallChurnRate,RateVsAvg,RiskLevel
+Month-to-month contract,0.2585,3876,Contract,0.2074,0.0511,Medium
+Fiber optic internet,0.2484,3140,Internet,0.2074,0.041,Medium
+Tenure < 12 months,0.2462,2222,Tenure,0.2074,0.0388,Medium
+Monthly Charges > $65,0.2394,3054,Billing,0.2074,0.032,Medium
+Electronic check pay,0.239,2356,Payment,0.2074,0.0316,Medium
+No Online Security,0.2348,3944,Services,0.2074,0.0274,Medium
+Senior Citizen,0.2333,1140,Demographics,0.2074,0.0259,Medium
+No Tech Support,0.2324,3915,Services,0.2074,0.025,Medium
+Paperless Billing,0.2137,4179,Billing,0.2074,0.0063,Medium
+No Partner,0.2126,3725,Demographics,0.2074,0.0052,Medium

@@ -1,0 +1,15 @@
+KPI,Value,Category
+Total Customers,7043.0,Headcount
+Total Churned,1461.0,Headcount
+Retained Customers,5582.0,Headcount
+Overall Churn Rate (%),20.74,Churn
+Avg Monthly Charges ($),59.2,Billing
+Avg Tenure (months),27.9,Tenure
+Month-to-Month Churn Rate (%),25.85,Contract
+Two-Year Contract Churn Rate (%),14.85,Contract
+Fiber Optic Churn Rate (%),24.84,Internet
+Electronic Check Churn Rate (%),23.9,Payment
+Senior Citizen Churn Rate (%),23.33,Demographics
+High Risk Customers,2176.0,Risk
+Avg Charges Churned ($),63.54,Billing
+Avg Charges Retained ($),58.06,Billing
